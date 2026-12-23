@@ -12,7 +12,7 @@
 ```bash
 git remote -v
 # 应该是：
-# origin  https://github.com/coding2world/100-days-pcie.git
+# origin  git@github.com:coding2world/100-days-pcie.git
 ```
 
 ## 3. 首次推送
@@ -21,10 +21,10 @@ git remote -v
 git push -u origin main
 ```
 
-## 4. 如果使用 SSH
+## 4. 如果使用 HTTPS
 
 ```bash
-git remote set-url origin git@github.com:coding2world/100-days-pcie.git
+git remote set-url origin https://github.com/coding2world/100-days-pcie.git
 git push -u origin main
 ```
 

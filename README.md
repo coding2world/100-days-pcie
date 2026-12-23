@@ -99,7 +99,7 @@ git push
 
 ```bash
 git remote -v
-# origin  https://github.com/coding2world/100-days-pcie.git
+# origin  git@github.com:coding2world/100-days-pcie.git
 ```
 
 首次推送（GitHub 上先建空仓库，不要勾 README）：
@@ -108,10 +108,10 @@ git remote -v
 git push -u origin main
 ```
 
-如果使用 SSH：
+如果使用 HTTPS：
 
 ```bash
-git remote set-url origin git@github.com:coding2world/100-days-pcie.git
+git remote set-url origin https://github.com/coding2world/100-days-pcie.git
 ```
 
 更详细的建仓步骤见 [`docs/GITHUB_SETUP.md`](docs/GITHUB_SETUP.md)。
