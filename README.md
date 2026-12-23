@@ -124,12 +124,11 @@ git remote set-url origin https://github.com/coding2world/100-days-pcie.git
 
 ## 许可证
 
-当前为课程草稿，许可证待作者确认。建议：
+- 课程内容（`lessons/`、`slides/`、`notes/`、`diagrams/`、README 等文字与图）：**CC BY-NC-SA 4.0** — 见 [`LICENSE`](LICENSE)
+- 代码示例与脚本（`scripts/`、`labs/` 中的代码）：**MIT** — 见 [`LICENSE-CODE`](LICENSE-CODE)
 
-- 课程内容（lessons/slides/notes/diagrams）：CC BY-NC-SA 4.0（免费学习/非商业）或 CC BY-SA 4.0（允许商用但要求署名+相同方式共享）；
-- 代码示例与脚本：MIT。
-
-如果你打算做成付费课，建议不要在公开 repo 放完整讲稿/视频；只放 syllabus + 样课。详见 [`docs/LICENSE_DECISION.md`](docs/LICENSE_DECISION.md)。
+署名：`coding2world / 100 Days of PCIe`，并附原仓库链接。  
+免费用课、非商业教学、内部分享可以；**禁止直接搬运整套课程去卖**；商业使用请联系作者。
 
 ## 反馈
 
