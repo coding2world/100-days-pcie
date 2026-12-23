@@ -26,7 +26,11 @@ fi
 git commit -m "day-${day3}: ${msg}"
 
 if git remote get-url origin >/dev/null 2>&1; then
-  git push -u origin HEAD
+  if git push -u origin HEAD; then
+    echo "Pushed."
+  else
+    echo "Committed locally, but push failed. Fix remote/auth and run: git push -u origin HEAD"
+  fi
 else
   echo "No origin remote. Create a GitHub repo and run:"
   echo "  git remote add origin https://github.com/<you>/<repo>.git"
