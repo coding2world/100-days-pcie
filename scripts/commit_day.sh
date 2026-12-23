@@ -6,7 +6,7 @@ cd "$ROOT"
 
 if [ $# -lt 1 ]; then
   echo "Usage: $0 <day> [message]"
-  echo "Example: $0 1 "USB overview""
+  echo "Example: $0 1 'USB overview'"
   exit 1
 fi
 
