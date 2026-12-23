@@ -2,13 +2,28 @@
 
 > 从宏观到细节，100 个 session 系统掌握 PCIe 架构、LTSSM/PHY、Transaction/Data Link 和 UVM 验证。
 
+**对外课程 · 100 sessions · 20 weeks · 从宏观到细节 · 讲清楚才算学会**
+
+## 课程定位
+
 这是一个 100 sessions 的 PCIe 学习仓库：从拓扑/配置空间/TLP 到 PHY/LTSSM、Data Link、UVM 验证和 capstone；每天有主题、产出和 git 提交入口。
+
+这不是“资料合集”，而是一门可以跟着学、也可以拿去讲的课。每节课都按同一标准交付：
+
+> **一句话定义 → 一张图 → 一个机制 → 一个反例/常见坑 → 一个验证点/断言 → 一个 lab → 一个小测。**
+
+当前版本：**v0.1**（100 天计划 + 100 天 workbook + Day 001 样板 lesson/slides/quiz；其余按 [`ROADMAP.md`](ROADMAP.md) 逐步补齐）。
 
 ## 适合谁
 
-- 数字芯片验证工程师，已有 USB/接口经验，想把 PHY/PIPE/LTSSM 体系化；
-- 准备面试平头哥、壁仞、字节、理想等高速接口/互连验证岗位；
-- 希望每天有一个可检查的产出，而不是“收藏资料”。
+- 数字芯片验证/设计工程师（1–3 年经验），做过 IP/子系统，想把 PCIe 架构、PHY/LTSSM、Transaction/Data Link 和 UVM 验证系统化，并能讲给别人听。
+- 想准备平头哥、壁仞、字节、理想等高速接口/互连验证岗位面试的人；
+- 想通过“讲给别人听”来检验自己是否真的学会的人。
+
+## 先修要求
+
+- 数字电路基础、Verilog/SystemVerilog、UVM 基础、至少一个 IP/子系统验证项目；不要求先学完 PCIe。
+- 能读英文 spec；不会的内容可以查，但不要跳过。
 
 ## 100 个 session 之后你应该能
 
@@ -18,10 +33,14 @@
 - 写出 LTSSM/Data Link 相关断言、覆盖点和 1 个可运行 lab
 - 用 30–60 秒回答 PCIe 架构/PHY/LTSSM/验证高频面试题
 
-## 课程结构
+## 课程形式
 
-100 sessions = **20 weeks × 5 sessions/week**。周末做周复盘、补 lab、上传 GitHub。  
-如果想把 100 sessions 压成 100 天，直接每天一个 session；如果每天只有 1 小时，建议拉长到 150 天。
+- **100 sessions = 20 weeks × 5 sessions/week**。周末复盘、补 lab、上传 GitHub。
+- 每个 session：**20–30 分钟讲解 + 1 张图 + 1 个 lab/小测 + 3 个面试问答**。
+- 每节课材料：`lessons/`（讲师讲义）、`slides/`（Marp/PPT）、`quizzes/`（小测+答案）、`notes/`（学员 workbook）、`labs/`（动手实验）。
+- 可以录成 10–15 分钟视频；也可以做直播/内部分享。讲稿标准见 [`TEACHING_GUIDE.md`](TEACHING_GUIDE.md)。
+
+## 课程结构
 
 | Phase | Weeks | 主题 | 重点 |
 |---|---|---|---|
@@ -31,51 +50,46 @@
 | 4 | Weeks 12–17 | 验证与系统 | UVM、LTSSM/Data Link/Transaction 验证、RTL/FPGA、CXL |
 | 5 | Weeks 18–20 | 项目 / 面试 / Capstone | 项目、模拟面试、capstone、发布 |
 
-## 仓库结构
+## 课程材料
 
-```text
-100-days-pcie/
-├── README.md
-├── PLAN.md                 # 20 周 / 100 sessions 计划
-├── PROGRESS.md             # 100 个 checkbox，完成一天勾一个
-├── DAILY_WORKFLOW.md       # 每天怎么学、怎么提交
-├── resources.md            # 书 / spec / GitHub / 代码 lab
-├── notes/                  # day-001.md ... day-100.md
-├── templates/              # 日笔记 / 周复盘 / lab report / 面试问答模板
-├── labs/                   # 每周 artifact / 小实验
-├── projects/               # capstone
-├── diagrams/               # 自己画的图
-├── qa/                     # 面试问答卡
-├── scripts/
-│   ├── commit_day.sh       # 标记进度 + commit + push
-│   ├── mark_progress.py
-│   └── progress.py
-├── references/             # 参考资料 / PDF
-└── .gitignore
-```
+| 材料 | 路径 | 说明 |
+|---|---|---|
+| 课程大纲 | [`SYLLABUS.md`](SYLLABUS.md) | 先修 / 目标 / 20 周安排 / 评估 |
+| 100 天计划 | [`PLAN.md`](PLAN.md) | 20 周 × 5 sessions，每天主题和 artifact |
+| 讲师指南 | [`TEACHING_GUIDE.md`](TEACHING_GUIDE.md) | 怎么讲、怎么录、怎么提问、怎么检查“讲清楚” |
+| 评估标准 | [`ASSESSMENT.md`](ASSESSMENT.md) | 周测 / lab / capstone / 口头答辩 |
+| 讲师讲义 | [`lessons/day-001.md`](lessons/day-001.md) | 样板课；其余按 ROADMAP 补齐 |
+| 幻灯片 | [`slides/day-001.md`](slides/day-001.md) | Marp 格式样板 |
+| 小测 | [`quizzes/day-001.md`](quizzes/day-001.md) | 5 题 + 答案样板 |
+| 学员 workbook | [`notes/day-001.md`](notes/day-001.md) | 每天填写的学习工作台 |
+| 进度 | [`PROGRESS.md`](PROGRESS.md) | 100 个 checkbox |
+| 资源 | [`resources.md`](resources.md) | spec / 书 / GitHub / lab |
+| 路线图 | [`ROADMAP.md`](ROADMAP.md) | v0.1 → v1.0 内容生产计划 |
+| 更新记录 | [`CHANGELOG.md`](CHANGELOG.md) | 课程版本变化 |
 
-## 快速开始
+## 怎么学
 
-1. 读 [`PLAN.md`](PLAN.md)，知道 20 周怎么走。
-2. 打开 [`notes/day-001.md`](notes/day-001.md)，按里面的 checklist 学。
-3. 每天完成：笔记 + 图/断言/代码 + 3 个问答 + 一个 lab 步骤。
-4. 提交当天：
-   ```bash
-   ./scripts/commit_day.sh 1 "USB 全景"
-   ```
-   脚本会自动把 `PROGRESS.md` 的 Day 001 勾上，并提交、推送到 `origin`。
-5. 周末看 [`PROGRESS.md`](PROGRESS.md)，做周复盘，补 lab。
+1. 读 [`SYLLABUS.md`](SYLLABUS.md) 和 [`PLAN.md`](PLAN.md)。
+2. 打开 `lessons/day-001.md` 先看讲解，再用 `notes/day-001.md` 做自己的笔记。
+3. 做 `quizzes/day-001.md` 的小测，再完成 `labs/` 里的本周 artifact。
+4. 每天提交：`./scripts/commit_day.sh 1 "..."`。
+5. 每周找一个“讲给同事/朋友听”的机会：能不看稿讲 10 分钟，才算过。
+
+## 怎么教
+
+- 先用 2 分钟讲“今天解决什么问题”，再给图，再进机制。
+- 讲完每个概念，停 30 秒问一个“为什么/不这样会怎样”。
+- 最后用 3 道小测检查听众，而不是问“听懂了吗”。
+- 录课后回看：有没有一页超过 3 个新概念？有没有一张图？有没有一个反例？
+- 详细流程见 [`TEACHING_GUIDE.md`](TEACHING_GUIDE.md)。
 
 ## 每天上传 GitHub
 
 ```bash
-# 看状态
-git status
+# 在仓库根目录，自动标记进度 + commit + push
+./scripts/commit_day.sh 1 "PCIe 全景"
 
-# 自动标记 Day N + commit + push
-./scripts/commit_day.sh 1 "USB 全景"
-
-# 如果只想手动提交
+# 或手动
 git add .
 git commit -m "day-001: USB 全景"
 git push
@@ -83,11 +97,9 @@ git push
 
 ## 远端仓库
 
-本仓库默认远端：
-
 ```bash
 git remote -v
-origin  https://github.com/coding2world/100-days-pcie.git
+# origin  https://github.com/coding2world/100-days-pcie.git
 ```
 
 首次推送（GitHub 上先建空仓库，不要勾 README）：
@@ -102,19 +114,25 @@ git push -u origin main
 git remote set-url origin git@github.com:coding2world/100-days-pcie.git
 ```
 
-更详细的 GitHub 建仓步骤见 [`docs/GITHUB_SETUP.md`](docs/GITHUB_SETUP.md)。
+更详细的建仓步骤见 [`docs/GITHUB_SETUP.md`](docs/GITHUB_SETUP.md)。
 
-## 资料
+## 资料与延伸
 
-- [`resources.md`](resources.md)：书 / spec / GitHub / lab
-- PCIe GitHub 资源清单见 [`resources.md`](resources.md)
 
-- [`DAILY_WORKFLOW.md`](DAILY_WORKFLOW.md)：每天的时间盒和提交规范
+- [`resources.md`](resources.md)：完整清单
+- [`DAILY_WORKFLOW.md`](DAILY_WORKFLOW.md)：每天时间盒和提交规范
 
-## 课程原则
+## 许可证
 
-1. **spec first**：结论以官方 spec 为准；GitHub/博客只做辅助。
-2. **output driven**：每天至少一个图/断言/代码/问答，不产出不算学。
-3. **one primary lab**：每个阶段只选一个主 lab，不要同时 clone 十几个仓库。
-4. **own words**：笔记用你自己的话；AI 可以用来出题/审查，但不要让它替你读 spec。
-5. **commit daily**：每天一个 commit，`day-XXX: ...`，让进度可见。
+当前为课程草稿，许可证待作者确认。建议：
+
+- 课程内容（lessons/slides/notes/diagrams）：CC BY-NC-SA 4.0（免费学习/非商业）或 CC BY-SA 4.0（允许商用但要求署名+相同方式共享）；
+- 代码示例与脚本：MIT。
+
+如果你打算做成付费课，建议不要在公开 repo 放完整讲稿/视频；只放 syllabus + 样课。详见 [`docs/LICENSE_DECISION.md`](docs/LICENSE_DECISION.md)。
+
+## 反馈
+
+- 发现错误：开 issue，写清“哪一天/哪一节/哪一句 + 你的依据（spec 章节/页码）”。
+- 想贡献：先看 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
+- 课程原则：**spec first，lab second，输出 third，讲清楚 fourth。**

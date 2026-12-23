@@ -5,7 +5,7 @@
 - 用户名：`coding2world`
 - 仓库名：`100-days-pcie`
 - **不要**勾选 README / .gitignore / License（本地已有）
-- Public 或 Private 都可以；学习笔记建议先 Private，之后再公开
+- 对外课程建议 Public；如果商业模式未定，可以先 Private，准备好再 Public。
 
 ## 2. 本地已有 remote
 
@@ -35,7 +35,7 @@ git push -u origin main
 ## 6. 每天
 
 ```bash
-./scripts/commit_day.sh 1 "USB 全景"
+./scripts/commit_day.sh 1 "PCIe 全景"
 ```
 
 脚本会自动 mark progress、commit、push。
